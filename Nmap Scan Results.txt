@@ -1,0 +1,15 @@
+Nmap Scan Results
+
+This folder contains Nmap scanning results
+collected from my own system.
+
+Activities:
+- Host discovery
+- Port scanning
+- Open port identification
+- Service version detection
+- Basic network reconnaissance
+
+Tools Used:
+- Nmap
+- Windows CMD

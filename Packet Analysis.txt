@@ -1,0 +1,16 @@
+Packet Analysis
+
+This folder contains network packet analysis
+and investigation details.
+
+Analysis Topics:
+- TCP three-way handshake
+- DNS traffic analysis
+- UDP communication
+- HTTP and HTTPS traffic
+- TCP SYN and RST flags
+- Suspicious traffic identification
+
+Objective:
+Understand network communication and
+identify unusual network activities.

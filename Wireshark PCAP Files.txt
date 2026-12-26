@@ -1,0 +1,19 @@
+Wireshark PCAP Files
+
+This folder contains sanitized network packet
+capture files collected during the project.
+
+Activities:
+- Network traffic capture
+- TCP packet observation
+- UDP traffic observation
+- DNS request analysis
+- Packet inspection
+
+Tools Used:
+- Wireshark
+- Nmap
+
+Note:
+All public PCAP files are inspected and
+sanitized to protect private information.

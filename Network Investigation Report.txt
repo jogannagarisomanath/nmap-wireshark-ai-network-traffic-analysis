@@ -1,0 +1,80 @@
+Network Investigation Report
+Nmap, Wireshark and AI-Assisted Network Traffic Analysis
+
+1. Project Overview
+This project focuses on network reconnaissance and traffic analysis using Nmap and Wireshark, with AI assistance to improve learning, troubleshooting, and investigation efficiency.
+
+I performed practical activities on my own system to understand how network scanning works, how packets travel across a network, and how to identify basic security concerns.
+
+ 2. AI-Assisted Learning and Practical Implementation
+I used AI as a learning and productivity assistant to understand Nmap commands, perform practical activities, troubleshoot errors, and understand network concepts.
+
+Instead of spending more time searching for every technical doubt, I used AI to get explanations, understand errors, and complete tasks more efficiently.
+
+I also verified the AI-generated suggestions through practical testing and my own understanding.
+
+ 3. Nmap Practical Experience
+I learned how to use Nmap through AI-assisted guidance and performed practical network scanning on my own system.
+
+Key activities:
+- Learned basic Nmap commands.
+- Performed port scanning.
+- Identified open and closed ports.
+- Understood service detection.
+- Learned basic network reconnaissance.
+- Analyzed scan results.
+
+4. Wireshark Traffic Analysis
+I used Wireshark to capture and analyze network packets.
+
+During packet analysis, I observed different types of network traffic, including TCP, DNS, HTTP, and HTTPS-related communication.
+
+While analyzing HTTP packets, I noticed that some HTTP communication was visible in readable plain text. This raised a security question about how sensitive information could be exposed when communication is not encrypted.
+
+5. Security Observation: HTTP vs HTTPS
+During my learning and investigation, I understood that HTTP does not encrypt application data by itself. As a result, information transmitted over HTTP may be readable by someone who can observe the network traffic.
+
+I also observed that HTTPS uses TLS encryption to protect communication between the browser and the website.
+
+I became interested in understanding the security implications of using HTTP instead of HTTPS.
+
+6. College Website Security Awareness
+During my learning, I noticed that my college website was using HTTP rather than HTTPS.
+
+I raised this observation with the concerned college representatives and explained the security importance of encrypted website communication.
+
+They acknowledged my observation, thanked me for bringing it to their attention, and informed me that they planned to migrate the website from HTTP to HTTPS.
+
+This experience helped me understand how basic network security knowledge can be applied to real-world situations and how security awareness can contribute to improving an organization's online security.
+
+7. AI-Assisted Problem Solving
+During the project, I faced technical doubts and errors while working with Nmap and Wireshark.
+
+I used AI to:
+- Understand technical errors.
+- Learn unfamiliar commands.
+- Clarify HTTP and HTTPS concepts.
+- Understand packet information.
+- Improve troubleshooting efficiency.
+- Prepare technical documentation.
+
+This experience taught me how to use AI responsibly to reduce learning time and improve productivity while verifying technical information through practical work.
+
+Skills and Knowledge Gained
+- Network reconnaissance using Nmap.
+- Packet capture and analysis using Wireshark.
+- Understanding TCP, DNS, HTTP, and HTTPS.
+- Basic port and service identification.
+- Understanding HTTP communication security risks.
+- AI-assisted technical learning and troubleshooting.
+- Real-world security awareness and communication.
+- Technical documentation and investigation reporting.
+
+9. Conclusion
+This project improved my practical understanding of network reconnaissance, packet analysis, and basic web communication security.
+
+One of my important learning experiences was identifying the security limitations of HTTP communication and understanding the importance of HTTPS encryption.
+
+I also learned how AI can help me learn new tools, solve technical doubts, troubleshoot errors, and complete technical tasks in less time.
+
+Overall, this project strengthened my interest in cybersecurity and helped me develop a practical, problem-solving mindset relevant to a SOC Analyst L1 role.
